@@ -322,6 +322,48 @@
         }
 
         /* -------------------------------------------------- */
+        /* ÉCRAN : fenêtre agrandie sur tout l'écran          */
+        /* -------------------------------------------------- */
+        @media screen {
+            body, html {
+                display: block;
+                padding: 0;
+                min-height: 0;
+            }
+
+            body {
+                padding-bottom: 30px;
+            }
+
+            .app-container {
+                width: 100%;
+                max-width: none;
+                min-height: calc(100vh - 30px);
+                display: flex;
+                flex-direction: column;
+            }
+
+            .content-frame {
+                flex: 1;
+            }
+
+            .app-header {
+                min-height: 34px;
+                padding: 5px 5px 5px 10px;
+            }
+
+            .app-header-title {
+                font-size: 16px;
+            }
+
+            .title-buttons span {
+                width: 26px;
+                height: 22px;
+                font: bold 14px/19px "Arial", sans-serif;
+            }
+        }
+
+        /* -------------------------------------------------- */
         /* TÉLÉPHONE : fenêtre pleine largeur, rien de coupé  */
         /* -------------------------------------------------- */
         @media screen and (max-width: 820px) {
