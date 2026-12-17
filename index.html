@@ -276,51 +276,6 @@
             margin-bottom: 8px;
         }
 
-        .taskbar {
-            position: fixed;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            height: 30px;
-            background: #c0c0c0;
-            border-top: 2px solid #ffffff;
-            box-shadow: 0 -1px #dfdfdf;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 2px 4px;
-            z-index: 10;
-        }
-
-        .start-btn {
-            padding: 2px 8px;
-            gap: 5px;
-        }
-
-        .start-logo {
-            display: inline-grid;
-            grid-template-columns: 6px 6px;
-            gap: 1px;
-            transform: skewX(-8deg);
-        }
-
-        .start-logo i {
-            width: 6px;
-            height: 5px;
-            display: block;
-        }
-
-        .taskbar-clock {
-            border: 1px solid;
-            border-color: #808080 #ffffff #ffffff #808080;
-            padding: 3px 10px;
-            font-size: 11px;
-        }
-
-        body {
-            padding-bottom: 50px;
-        }
-
         /* -------------------------------------------------- */
         /* ÉCRAN : fenêtre agrandie sur tout l'écran          */
         /* -------------------------------------------------- */
@@ -331,14 +286,10 @@
                 min-height: 0;
             }
 
-            body {
-                padding-bottom: 44px;
-            }
-
             .app-container {
                 width: 100%;
                 max-width: none;
-                min-height: calc(100vh - 44px);
+                min-height: 100vh;
                 display: flex;
                 flex-direction: column;
             }
@@ -364,31 +315,6 @@
                 font-size: 14px;
             }
 
-            .taskbar {
-                height: 44px;
-                padding: 4px 6px;
-            }
-
-            .start-btn {
-                padding: 4px 12px;
-                gap: 8px;
-                font-size: 15px;
-            }
-
-            .start-logo {
-                grid-template-columns: 9px 9px;
-            }
-
-            .start-logo i {
-                width: 9px;
-                height: 8px;
-            }
-
-            .taskbar-clock {
-                padding: 6px 14px;
-                font-size: 14px;
-            }
-
             .title-buttons span {
                 width: 34px;
                 height: 28px;
@@ -402,7 +328,7 @@
         @media screen and (max-width: 820px) {
             body, html {
                 display: block;
-                padding: 0 0 44px 0;
+                padding: 0;
             }
 
             .app-header-title {
@@ -446,9 +372,6 @@
                 width: 64px;
             }
 
-            .taskbar-clock {
-                display: none;
-            }
         }
 
         /* -------------------------------------------------- */
@@ -486,7 +409,7 @@
                 padding: 0 !important;
             }
 
-            .app-header, .app-toolbar, .tab-sheet-container, .app-footer, .taskbar, .hide-on-print {
+            .app-header, .app-toolbar, .tab-sheet-container, .app-footer, .hide-on-print {
                 display: none !important; 
             }
 
@@ -819,14 +742,6 @@
 
     </div>
 
-    <div class="taskbar hide-on-print" aria-hidden="true">
-        <button class="win95-btn start-btn" type="button" tabindex="-1" onclick="window.print()" title="Imprimer le CV">
-            <span class="start-logo"><i style="background:#ff0000"></i><i style="background:#00a000"></i><i style="background:#0000ff"></i><i style="background:#ffcc00"></i></span>
-            Démarrer
-        </button>
-        <div class="taskbar-clock" id="clock"></div>
-    </div>
-
     <script>
         function switchSection(tabElement, sectionId) {
             document.querySelectorAll('.tab-sheet').forEach(tab => {
@@ -851,13 +766,6 @@
             });
         });
 
-        function tick() {
-            const d = new Date();
-            document.getElementById('clock').textContent =
-                String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
-        }
-        tick();
-        setInterval(tick, 30000);
     </script>
 </body>
 </html>
