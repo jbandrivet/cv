@@ -49,22 +49,7 @@
             justify-content: space-between;
         }
 
-        .title-buttons {
-            display: flex;
-            gap: 2px;
-        }
 
-        .title-buttons span {
-            width: 18px;
-            height: 16px;
-            background: #c0c0c0;
-            border: 1px solid;
-            border-color: #ffffff #0a0a0a #0a0a0a #ffffff;
-            box-shadow: inset -1px -1px #808080;
-            font: bold 10px/13px "Arial", sans-serif;
-            text-align: center;
-            color: #000000;
-        }
 
         .app-header-title {
             font-weight: bold;
@@ -248,16 +233,6 @@
             border: 1px solid #808080;
         }
 
-        .app-footer {
-            margin-top: 8px;
-            display: flex;
-            background: #c0c0c0;
-            border: 2px solid;
-            border-color: #808080 #ffffff #ffffff #808080;
-            padding: 4px 8px;
-            justify-content: space-between;
-            font-size: 11px;
-        }
 
         .print-link-header {
             display: none;
@@ -307,19 +282,8 @@
                 font-size: 18px;
             }
 
-            .app-footer {
-                padding: 8px 10px;
-            }
 
-            .app-footer div {
-                font-size: 14px;
-            }
 
-            .title-buttons span {
-                width: 34px;
-                height: 28px;
-                font: bold 18px/25px "Arial", sans-serif;
-            }
         }
 
         /* -------------------------------------------------- */
@@ -409,7 +373,7 @@
                 padding: 0 !important;
             }
 
-            .app-header, .app-toolbar, .tab-sheet-container, .app-footer, .hide-on-print {
+            .app-header, .app-toolbar, .tab-sheet-container, .hide-on-print {
                 display: none !important; 
             }
 
@@ -555,7 +519,6 @@
         
         <div class="app-header">
             <div class="app-header-title">CV - Jean-Baptiste Andrivet</div>
-            <div class="title-buttons" aria-hidden="true"><span>_</span><span>□</span><span>×</span></div>
         </div>
 
         <div class="app-toolbar">
@@ -733,11 +696,6 @@
                 </ul>
             </div>
 
-        </div>
-
-        <div class="app-footer">
-            <div>Statut : Prêt</div>
-            <div>Objets : 4 Onglets</div>
         </div>
 
     </div>
